@@ -43,8 +43,7 @@
     "verify:sync": "node verify/sync.mjs"
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "^4.0.1-rc.1",
-    "@deepseek-ai/dsh-client-ui-primitives": ">=0.1.0"
+    "@deepseek-ai/cordis": "^4.0.1-rc.1"
   },
   "license": "MIT",
   "files": [
