@@ -76,11 +76,40 @@ Put it in its own subdir `plugins/<fork-slug>/`, name it `@muen/<fork-slug>`, an
   under your account and depend on those.
 - Keep the plugin generic/configurable (no Muen secrets or a specific client baked in).
 
-## Publish (register with the DSH market)
+## Publish (index, then the community catalog)
 
-The market (`dshmarket`) shows the curated catalog at `awesome-dsh-plugin.com/plugins.json`, which is
-**generated** from `github.com/awesome-dsh-plugin/awesome-dsh-plugin`'s `data/plugins/*.yml`. To
-register a plugin:
+Two independent routes make a plugin findable, and the first is the one we control.
+
+### Our own index — one URL, every plugin here
+
+`market/index.json` is a **format-1 plugin index**: the file a person adds under **Plugins →
+Discover → Index sources**. Add it with this exact URL:
+
+```
+https://raw.githubusercontent.com/muen-collective/muen-plugins/main/market/index.json
+```
+
+Point it at the **raw file**. A repo page (`https://github.com/muen-collective/muen-plugins`) is not
+an index: the source is fetched as JSON with redirects refused, so a page arrives as HTML and fails
+validation with `$.format must be 1`.
+
+The file is generated, never hand-edited — every version installs from a pinned commit, so a wrong
+entry would install the wrong code silently:
+
+```sh
+npm run index:build   # rewrite it from git + each plugin's package.json
+npm run index:check   # fail when the committed file is stale (CI runs this)
+```
+
+Bump `package.json`, commit, tag `<plugin>-vX.Y.Z`, push the tag, then run `index:build` and commit.
+The withheld list is shared with `scripts/pack-all.mjs`, so a WIP plugin cannot reach the index. See
+[`market/README.md`](market/README.md).
+
+### The community catalog
+
+The market (`dshmarket`) also shows the curated catalog at `awesome-dsh-plugin.com/plugins.json`,
+which is **generated** from `github.com/awesome-dsh-plugin/awesome-dsh-plugin`'s
+`data/plugins/*.yml`. Worth doing for reach; registering costs one PR:
 
 1. Push this repo to GitHub and make it **public**; add the **`dsh-plugin`** topic. The repo must be
    **≥1 day old and ≥10 commits** (CI checks this).

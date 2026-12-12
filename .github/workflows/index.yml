@@ -1,0 +1,27 @@
+name: Index
+
+# `market/index.json` is served from `main` and is what a DSH install reads as an index source, so a
+# stale one is a wrong install, not a cosmetic diff: each entry installs from a pinned commit, and a
+# commit that does not carry the version it is listed for installs other code silently.
+#
+# `build-index.mjs --check` rewrites the file in memory and compares, so this catches both a version
+# bump that was never regenerated and a hand edit that drifted from git. The test file re-checks the
+# statements themselves against git and pins that withheld plugins stay out.
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # tags name released versions, and their commits must be present
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run index:check
+      - run: node --test tests/market-index.test.mjs

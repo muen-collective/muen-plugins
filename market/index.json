@@ -1,0 +1,567 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Muen Plugins",
+    "zh": "Muen 插件"
+  },
+  "description": {
+    "en": "Plugins Muen builds for DeepSeek Harness: the quality-of-life set, the Generate and Assets surfaces, and the appearance and language plugins. Each version installs from a pinned commit.",
+    "zh": "Muen 为 DeepSeek Harness 构建的插件：体验增强套件、Generate 与 Assets 界面，以及外观与语言插件。每个版本都从固定提交安装。"
+  },
+  "metadata": {
+    "categories": {
+      "qol": {
+        "title": {
+          "en": "Quality of life",
+          "zh": "体验增强"
+        }
+      },
+      "media": {
+        "title": {
+          "en": "Media & generation",
+          "zh": "媒体与生成"
+        }
+      },
+      "workflow": {
+        "title": {
+          "en": "Workflow & assets",
+          "zh": "工作流与素材"
+        }
+      },
+      "appearance": {
+        "title": {
+          "en": "Appearance & language",
+          "zh": "外观与语言"
+        }
+      },
+      "tools": {
+        "title": {
+          "en": "Tools & context",
+          "zh": "工具与上下文"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@muen/dsh-assets",
+      "title": {
+        "en": "dsh-assets"
+      },
+      "description": {
+        "en": "The Assets library for DeepSeek Harness: an index over the folders a person adds — the ones their projects already live in, outside this app — so a finished picture can be found again, read, and regenerated. It owns no bytes: it reads the run records the Generate plugin writes and points at the files they saved. The MVP is the catalog job (find the original), not the review job (stars, colour tags, keywords)."
+      },
+      "author": "Muen Collective",
+      "homepage": "https://github.com/muen-collective/muen-plugins/tree/main/plugins/dsh-assets",
+      "repository": {
+        "url": "https://github.com/muen-collective/muen-plugins",
+        "directory": "plugins/dsh-assets"
+      },
+      "metadata": {
+        "category": "workflow"
+      },
+      "versions": [
+        {
+          "version": "0.2.3",
+          "publishTimestamp": 1792557565,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "83a291fa6a4fbde58ebae118df43013404088594",
+            "path": "plugins/dsh-assets"
+          }
+        },
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1790452272,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "6eb1a40131a4f7835290a5d4bff580cde297e988",
+            "path": "plugins/dsh-assets"
+          }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1790424064,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "6c43736642768a37f8e94c724f57f93f9df71636",
+            "path": "plugins/dsh-assets"
+          }
+        },
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1790403115,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "036d019ef3e9bc23250ff934b80398df0e5a2faf",
+            "path": "plugins/dsh-assets"
+          }
+        },
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1790401097,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "cdb3499fa3eb142b470546451c03a8f27e2153e7",
+            "path": "plugins/dsh-assets"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@muen/dsh-brand-swap",
+      "title": {
+        "en": "dsh-brand-swap"
+      },
+      "description": {
+        "en": "White-label brand swap for DeepSeek Harness — replaces the DeepSeek mark in the sidebar and hero with a per-profile wordmark (row config) or uploaded transparent PNG logos for light and dark themes via a Settings → Brand page, and (with the hero tagline seam) the blank-session hero headline. Neutral defaults; every Brand OS configures its own identity."
+      },
+      "author": "Muen Collective",
+      "homepage": "https://github.com/muen-collective/muen-plugins/tree/main/plugins/dsh-brand-swap",
+      "repository": {
+        "url": "https://github.com/muen-collective/muen-plugins",
+        "directory": "plugins/dsh-brand-swap"
+      },
+      "metadata": {
+        "category": "appearance"
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1789695873,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "b89f30aaf9f79fdc5b70358ebdfd300f8fb67489",
+            "path": "plugins/dsh-brand-swap"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@muen/dsh-browser-skill",
+      "title": {
+        "en": "dsh-browser-skill"
+      },
+      "description": {
+        "en": "Muen fork of BrowserSkill's DeepSeek Harness plugin — re-skinned to the Mitsu/EVA theme (overlay follows the host theme, tab icon removed, no third-party brand mark), de-oranged, and rebranded. Same bsk bridge + browser_* tools as upstream."
+      },
+      "author": "Muen Collective",
+      "homepage": "https://github.com/muen-collective/muen-plugins/tree/main/plugins/dsh-browser-skill",
+      "repository": {
+        "url": "https://github.com/muen-collective/muen-plugins",
+        "directory": "plugins/dsh-browser-skill"
+      },
+      "metadata": {
+        "category": "tools"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1791554667,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "df106327c044369a58377f0a63d987bf861bd904",
+            "path": "plugins/dsh-browser-skill"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@muen/dsh-changes-card",
+      "title": {
+        "en": "dsh-changes-card"
+      },
+      "description": {
+        "en": "Kun-style changed-files summary card for the DSH conversation: a white card at the end of a turn — 'Edited 3 files +6 −1' with per-file rows — computed from the turn's own file tools, so it also appears where the Host's change recorder announced nothing."
+      },
+      "author": "Muen Collective",
+      "homepage": "https://github.com/muen-collective/muen-plugins/tree/main/plugins/dsh-changes-card",
+      "repository": {
+        "url": "https://github.com/muen-collective/muen-plugins",
+        "directory": "plugins/dsh-changes-card"
+      },
+      "metadata": {
+        "category": "qol"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1789777748,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "a812113a1e6bd02a3fa25ebf01dc71b602b580e0",
+            "path": "plugins/dsh-changes-card"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@muen/dsh-codex-fold",
+      "title": {
+        "en": "dsh-codex-fold"
+      },
+      "description": {
+        "en": "Codex-style agent-loop folding for the DSH conversation, localized: finished turns fold, the thinking/tool/context runs between prose collapse into one summary chip per run, and expanding shows the native rows again. Forked from dsh-auto-collapse 0.2.1 (MIT) with every hardcoded string replaced by locale lookups, plus fixes for an icon-size and stylesheet-lifetime defect."
+      },
+      "author": "Muen Collective",
+      "homepage": "https://github.com/muen-collective/muen-plugins/tree/main/plugins/dsh-codex-fold",
+      "repository": {
+        "url": "https://github.com/muen-collective/muen-plugins",
+        "directory": "plugins/dsh-codex-fold"
+      },
+      "metadata": {
+        "category": "qol"
+      },
+      "versions": [
+        {
+          "version": "0.2.1-muen.5",
+          "publishTimestamp": 1789810992,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "c3fa8d5e637768c47e045f30145ea62a3863d785",
+            "path": "plugins/dsh-codex-fold"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@muen/dsh-composer-race",
+      "title": {
+        "en": "dsh-composer-race"
+      },
+      "description": {
+        "en": "A race light around the composer edge while the addressed agent is working. Client-only: one hidden marker inside the composer card plus one stylesheet keyed on [data-composer-card] and :has(). The two dots follow the selected theme — EVA Dark purple+green, EVA Light dark-blue+light-blue, Regular the theme's own accent — via [data-muen-race-theme] on the marker."
+      },
+      "author": "Muen Collective",
+      "homepage": "https://github.com/muen-collective/muen-plugins/tree/main/plugins/dsh-composer-race",
+      "repository": {
+        "url": "https://github.com/muen-collective/muen-plugins",
+        "directory": "plugins/dsh-composer-race"
+      },
+      "metadata": {
+        "category": "appearance"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1790533732,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "b3cd5986a234dd9ebee1874687d96fd24c24a3ad",
+            "path": "plugins/dsh-composer-race"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@muen/dsh-context-watchdog",
+      "title": {
+        "en": "dsh-context-watchdog"
+      },
+      "description": {
+        "en": "Context alert with a model-aware threshold policy: a full-width banner above the composer when a session's context passes max(floor, min(percent% of the window, ceiling)), offering a new session, a token-banded snooze, or dismissal — plus a Settings -> General row that owns the policy."
+      },
+      "author": "Muen Collective",
+      "homepage": "https://github.com/muen-collective/muen-plugins/tree/main/plugins/dsh-context-watchdog",
+      "repository": {
+        "url": "https://github.com/muen-collective/muen-plugins",
+        "directory": "plugins/dsh-context-watchdog"
+      },
+      "metadata": {
+        "category": "tools"
+      },
+      "versions": [
+        {
+          "version": "2.0.2",
+          "publishTimestamp": 1790348286,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "59c4aa9cb777d9addcf9b1ab1788824f714692aa",
+            "path": "plugins/dsh-context-watchdog"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@muen/dsh-draw",
+      "title": {
+        "en": "dsh-draw"
+      },
+      "description": {
+        "en": "A board the agent can see: sketch the thing that is too fiddly to describe, and the agent reads it as element summaries rather than as pixels."
+      },
+      "author": "Muen Collective",
+      "homepage": "https://github.com/muen-collective/muen-plugins/tree/main/plugins/dsh-draw",
+      "repository": {
+        "url": "https://github.com/muen-collective/muen-plugins",
+        "directory": "plugins/dsh-draw"
+      },
+      "metadata": {
+        "category": "tools"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1794362613,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "239bb184def40627ea758217fe322d6392b32249",
+            "path": "plugins/dsh-draw"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@muen/dsh-fast-context",
+      "title": {
+        "en": "dsh-fast-context"
+      },
+      "description": {
+        "en": "Pre-send workspace retrieval: one background Explore agent per new session, started the moment the session opens and before the user types. Its evidence pack is prepended to the model's first step, plus a card above the composer showing the run. Gives the context-watchdog's \"New session\" advice somewhere warm to land."
+      },
+      "author": "Muen Collective",
+      "homepage": "https://github.com/muen-collective/muen-plugins/tree/main/plugins/dsh-fast-context",
+      "repository": {
+        "url": "https://github.com/muen-collective/muen-plugins",
+        "directory": "plugins/dsh-fast-context"
+      },
+      "metadata": {
+        "category": "tools"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1791810386,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "b5a2da2542ea6ec1a9f07f0bd46c827e15e76183",
+            "path": "plugins/dsh-fast-context"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@muen/dsh-generate",
+      "title": {
+        "en": "dsh-generate"
+      },
+      "description": {
+        "en": "The Generate space for DeepSeek Harness: one provider-neutral plugin that holds several providers, in this order everywhere — RunningHub and Comfy Cloud (workflows), Krea (image) and Magnific last (its key still to be tested) — each with its own key and its own workflows, opened as surfaces inside the one Generate pane. The provider registry, the Models-shaped settings page and the payload gate with the run are built (Krea can run; RunningHub's run is owed). The strip, the Regenerate handoff, the uploads copy and the session store ship too. Three skills ship inside it: add-rh-workflow installs a workflow, design-generate-screen decides what its screen shows."
+      },
+      "author": "Muen Collective",
+      "homepage": "https://github.com/muen-collective/muen-plugins/tree/main/plugins/dsh-generate",
+      "repository": {
+        "url": "https://github.com/muen-collective/muen-plugins",
+        "directory": "plugins/dsh-generate"
+      },
+      "metadata": {
+        "category": "media"
+      },
+      "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1790424064,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "6c43736642768a37f8e94c724f57f93f9df71636",
+            "path": "plugins/dsh-generate"
+          }
+        },
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1790403466,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "cd3a69fe48a106b17428ab3caa0fad25ff68cfb5",
+            "path": "plugins/dsh-generate"
+          }
+        },
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1790403115,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "036d019ef3e9bc23250ff934b80398df0e5a2faf",
+            "path": "plugins/dsh-generate"
+          }
+        },
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1790401097,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "cdb3499fa3eb142b470546451c03a8f27e2153e7",
+            "path": "plugins/dsh-generate"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@muen/dsh-localize",
+      "title": {
+        "en": "dsh-localize"
+      },
+      "description": {
+        "en": "Language and translation control for DeepSeek Harness: the languages we own are added to the shared catalog, and a sidebar globe switches between them. Neutral; catalogs en/zh/ko/ja/fr/de."
+      },
+      "author": "Muen Collective",
+      "homepage": "https://github.com/muen-collective/muen-plugins/tree/main/plugins/dsh-localize",
+      "repository": {
+        "url": "https://github.com/muen-collective/muen-plugins",
+        "directory": "plugins/dsh-localize"
+      },
+      "metadata": {
+        "category": "appearance"
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1790452272,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "6eb1a40131a4f7835290a5d4bff580cde297e988",
+            "path": "plugins/dsh-localize"
+          }
+        },
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1790424064,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "6c43736642768a37f8e94c724f57f93f9df71636",
+            "path": "plugins/dsh-localize"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@muen/dsh-styling",
+      "title": {
+        "en": "dsh-styling"
+      },
+      "description": {
+        "en": "Look styling for DeepSeek Harness: add the folder your look photos live in, let the host probe it into one folder per look (originals + final), review every look as a cover on the PLP, open a 2048px before/after wipe with pan and zoom on the PDP, and queue only the looks you have not approved."
+      },
+      "author": "Muen Collective",
+      "homepage": "https://github.com/muen-collective/muen-plugins/tree/main/plugins/dsh-styling",
+      "repository": {
+        "url": "https://github.com/muen-collective/muen-plugins",
+        "directory": "plugins/dsh-styling"
+      },
+      "metadata": {
+        "category": "media"
+      },
+      "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1793032864,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "dc80c37a80ad6310c64c6cbf3255b7fcb6ea89fe",
+            "path": "plugins/dsh-styling"
+          }
+        },
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1793032644,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "5ac99f26e81608dfef461ab8cb9ec94edd11df80",
+            "path": "plugins/dsh-styling"
+          }
+        },
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1793030273,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "1d1ca539f0d8328b8681d66513ec8c71ea6abdb5",
+            "path": "plugins/dsh-styling"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@muen/dsh-turn-summary",
+      "title": {
+        "en": "dsh-turn-summary"
+      },
+      "description": {
+        "en": "Kun-style turn summary for the DSH conversation: one muted, localized row per finished turn — 'Processed 1m 26s · 12 steps · Edited 3 files' — that expands into what the turn actually did."
+      },
+      "author": "Muen Collective",
+      "homepage": "https://github.com/muen-collective/muen-plugins/tree/main/plugins/dsh-turn-summary",
+      "repository": {
+        "url": "https://github.com/muen-collective/muen-plugins",
+        "directory": "plugins/dsh-turn-summary"
+      },
+      "metadata": {
+        "category": "qol"
+      },
+      "versions": [
+        {
+          "version": "1.0.2",
+          "publishTimestamp": 1789778328,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "ac789b53eb9bc4e7be34c63705da7e6fc7098e73",
+            "path": "plugins/dsh-turn-summary"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@muen/dsh-white-label",
+      "title": {
+        "en": "dsh-white-label"
+      },
+      "description": {
+        "en": "Filesystem-based white-label brand plugin for DeepSeek Harness — reads brand files from <DSH_HOME>/brand/, exposes them as a cordis service, and owns the brand document that white-labels the sidebar and hero marks, the hero tagline, and the run-status label."
+      },
+      "author": "Muen Collective",
+      "homepage": "https://github.com/muen-collective/muen-plugins/tree/main/plugins/dsh-white-label",
+      "repository": {
+        "url": "https://github.com/muen-collective/muen-plugins",
+        "directory": "plugins/dsh-white-label"
+      },
+      "metadata": {
+        "category": "appearance"
+      },
+      "versions": [
+        {
+          "version": "0.1.0-dev.2",
+          "publishTimestamp": 1791463495,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/muen-collective/muen-plugins",
+            "commit": "c4e63e542a781cd3816cb10395fd775a6d2ed825",
+            "path": "plugins/dsh-white-label"
+          }
+        }
+      ]
+    }
+  ]
+}
